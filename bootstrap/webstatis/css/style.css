@@ -1,0 +1,92 @@
+body {
+    background: #ccc;
+}
+
+#judul {
+    background: url("../img/pasir.png") rgba(0, 0, 0, 0.382);
+    height: 115px;
+    margin: 10px auto -15px auto;
+    padding: 10px 0px 20px 0px;
+    border-radius: 10px; 
+    box-shadow: 0 0 10px rgb(0, 0, 0) inset;
+}
+
+#logo {
+    float: left;
+    height: 125px;
+    margin-right: 10px;
+    text-shadow: 1px 1px 1px rgba(133, 8, 235, 0.2) ;
+}
+header, nav, section{
+    display: block;
+}
+.webstatis {
+    margin: 10px auto;
+    width: 95%;
+}
+/* ini css menu */
+
+nav ul {
+    width: 100%;
+    list-style: none;
+    position: relative;
+    display: inline-table;
+    padding: 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000000 inset;
+}
+
+nav ul:after {
+    content: "";
+    clear: both;
+    display: block;
+}
+nav ul li {
+    float: left;
+}
+nav ul li:hover {
+    background: #0ef00e;
+    border-radius: 5px;
+
+}
+nav ul li:hover a {
+    color: darkseagreen;
+    
+}
+nav ul li a {
+    display: block;
+    padding: 15px 25px;
+    color: #fff;
+    text-decoration: none;
+}
+nav ul ul {
+    display: none;
+    background: #0ef00e;
+    border-radius: 0;
+    padding: 0;
+    position: absolute;
+    top: 100%;
+    width: 250px;
+
+}
+nav ul li:hover > ul {
+    display: block;  
+}
+nav ul ul li {
+    float: none;
+    border-top: 1px solid #000000;
+    position: relative;
+}
+nav ul ul li a {
+    padding: 10px 20px;
+    color: #000;
+}
+nav ul ul li a:hover {
+    background: #cc00ff;
+    color: #a00e94;
+}
+nav ul ul ul {
+    position: absolute;
+    left: 100%;
+    top:0;
+}
